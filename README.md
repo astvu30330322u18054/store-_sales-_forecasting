@@ -52,7 +52,9 @@ Normalized sales values for comparison
 
 Prepared data for visualization & forecasting
 
-7. Dashboard Components
+7. Dashboard Component
+<img width="1039" height="546" alt="WhatsApp Image 2026-05-18 at 8 53 20 AM" src="https://github.com/user-attachments/assets/0f8bab97-e23c-4ccc-92aa-e990dd417b60" />
+
 Sales Trends
 Shows overall sales movement over time.
 
@@ -65,6 +67,7 @@ Purpose: Spot top-performing and underperforming stores.
 
 Category Analysis
 Displays contribution of product categories.
+<img width="1036" height="543" alt="WhatsApp Image 2026-05-18 at 8 57 51 AM" src="https://github.com/user-attachments/assets/5c7c99c3-e512-40ef-80eb-50f477529f15" />
 
 Purpose: Understand demand drivers.
 
